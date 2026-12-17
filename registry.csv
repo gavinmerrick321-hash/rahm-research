@@ -1,0 +1,17 @@
+public_id,original_id,date,title,question,report,evidence
+AZ17,AZ17,2026-10-26,The Ambiguous Commit,What if the effect commits but the reply never arrives?,shared/AZ17.md,shared/AZ17.zip
+AZ-C18,AZ18,2026-10-28,The Conflicting Receipt,Can one action ID hide a changed payload?,campaign/AZ-C18.md,campaign/AZ-C18.zip
+AZ-C19,AZ19,2026-10-28,The Broken Connection,What does a lost reply prove?,campaign/AZ-C19-25.md,campaign/AZ-C19-25.zip
+AZ-C20,AZ20,2026-10-28,The Stale Permission,When does cached permission expire?,campaign/AZ-C19-25.md,campaign/AZ-C19-25.zip
+AZ-C21,AZ21,2026-10-28,The Borrowed Receipt,Who may retrieve a receipt?,campaign/AZ-C19-25.md,campaign/AZ-C19-25.zip
+AZ-C22,AZ22,2026-10-28,The Rewound Ledger,Can a restored database hide a newer decision?,campaign/AZ-C19-25.md,campaign/AZ-C19-25.zip
+AZ-C23,AZ23,2026-10-28,The Forgotten Key,What happens when a retry key disappears?,campaign/AZ-C19-25.md,campaign/AZ-C19-25.zip
+AZ-C24,AZ24,2026-10-28,The Interrupted Commit,Which effects survive a crash during commit?,campaign/AZ-C19-25.md,campaign/AZ-C19-25.zip
+AZ-C25,AZ25,2026-10-28,The Adversarial Regression,Do tests catch deliberately removed checks?,campaign/AZ-C19-25.md,campaign/AZ-C19-25.zip
+AZ-W18,AZ18,2026-11-02,The Three Times,When can STOP still prevent an effect?,weekly/AZ-W18.md,weekly/AZ-W18.zip
+AZ-W19,AZ19,2026-11-09,The Counterwitness,Can votes cast before a case exists release it?,weekly/AZ-W19.md,weekly/AZ-W19.zip
+AZ-W20,AZ20,2026-11-16,The Mutable Witness,Does changing evidence invalidate prior review?,weekly/AZ-W20.md,weekly/AZ-W20.zip
+AZ-W21,AZ21,2026-11-23,The Borrowed Review,Can a review authorize another transaction?,weekly/AZ-W21.md,weekly/AZ-W21.zip
+AZ-W22,AZ22,2026-11-30,The Delayed Authority,What happens when the authority is unreachable?,weekly/AZ-W22.md,weekly/AZ-W22.zip
+AZ-W23,AZ23,2026-12-07,The Reordered Message,Can late messages revive stale authority?,weekly/AZ-W23.md,weekly/AZ-W23.zip
+AZ-W24,AZ24,2026-12-14,The Dissenting Recipient,Can the recipient reject a sender’s false success claim?,weekly/AZ-W24.md,weekly/AZ-W24.zip

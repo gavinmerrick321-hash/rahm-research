@@ -1,0 +1,14 @@
+test_changed_weight (test_chamber.Scenarios.test_changed_weight) ... ok
+test_current (test_chamber.Scenarios.test_current) ... ok
+test_echo (test_chamber.Scenarios.test_echo) ... ok
+test_invalid_weight (test_chamber.Scenarios.test_invalid_weight) ... ok
+test_prior (test_chamber.Scenarios.test_prior) ... ok
+test_reverse_order (test_chamber.Scenarios.test_reverse_order) ... ok
+test_stop (test_chamber.Scenarios.test_stop) ... ok
+test_undated (test_chamber.Scenarios.test_undated) ... ok
+test_unknown_product (test_chamber.Scenarios.test_unknown_product) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.223s
+
+OK

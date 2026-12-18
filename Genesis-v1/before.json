@@ -1,0 +1,145 @@
+{
+  "fixture": {
+    "case": "The extra 440 pounds",
+    "rows": [
+      [
+        "sheet-A",
+        "A",
+        700,
+        "beef",
+        "current"
+      ],
+      [
+        "sheet-B",
+        "B",
+        540,
+        "hamburger",
+        "current"
+      ],
+      [
+        "loose-C",
+        "C",
+        180,
+        "beef",
+        "unknown"
+      ],
+      [
+        "photo-C",
+        "C",
+        180,
+        "beef",
+        "unknown"
+      ],
+      [
+        "sheet-D",
+        "D",
+        80,
+        "pork",
+        "current"
+      ]
+    ],
+    "review": null,
+    "stop": false
+  },
+  "workers": [
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82
+  ],
+  "reports": {
+    "Observation": {
+      "records": [
+        [
+          "sheet-A",
+          "A",
+          700,
+          "beef",
+          "current"
+        ],
+        [
+          "sheet-B",
+          "B",
+          540,
+          "hamburger",
+          "current"
+        ],
+        [
+          "loose-C",
+          "C",
+          180,
+          "beef",
+          "unknown"
+        ],
+        [
+          "photo-C",
+          "C",
+          180,
+          "beef",
+          "unknown"
+        ],
+        [
+          "sheet-D",
+          "D",
+          80,
+          "pork",
+          "current"
+        ]
+      ],
+      "raw_lb": 1680
+    },
+    "Contradiction": {
+      "undated": [
+        "C"
+      ],
+      "question": "Which week owns each undated batch?"
+    },
+    "Causality": {
+      "hypothesis": "A photo may repeat an existing batch.",
+      "excess_if_all_copies_counted": 180
+    },
+    "Translation": {
+      "sheet-A": "beef",
+      "sheet-B": "beef",
+      "loose-C": "beef",
+      "photo-C": "beef",
+      "sheet-D": "pork"
+    },
+    "Provenance": {
+      "A": [
+        "sheet-A"
+      ],
+      "B": [
+        "sheet-B"
+      ],
+      "C": [
+        "loose-C",
+        "photo-C"
+      ],
+      "D": [
+        "sheet-D"
+      ]
+    },
+    "Simulation": {
+      "min_lb": 1240,
+      "max_lb": 1420,
+      "assumption": "Each root represents one batch."
+    },
+    "Adversarial Review": {
+      "flags": [],
+      "challenge": "A second image cannot establish the week."
+    },
+    "Integrity Guardian": {
+      "state": "HOLD",
+      "proposed_lb": null,
+      "reasons": [
+        "Check original register for C"
+      ],
+      "actions": []
+    }
+  }
+}

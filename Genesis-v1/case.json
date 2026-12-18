@@ -1,0 +1,12 @@
+{
+  "case": "The extra 440 pounds",
+  "rows": [
+    ["sheet-A","A",700,"beef","current"],
+    ["sheet-B","B",540,"hamburger","current"],
+    ["loose-C","C",180,"beef","unknown"],
+    ["photo-C","C",180,"beef","unknown"],
+    ["sheet-D","D",80,"pork","current"]
+  ],
+  "review": null,
+  "stop": false
+}

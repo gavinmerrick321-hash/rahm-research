@@ -1,0 +1,41 @@
+{
+  "architecture": "RAHM Genesis Chamber",
+  "revision": "0.2.0",
+  "mode": "INCUBATION_ONLY",
+  "default_external_permissions": [],
+  "agents": [
+    {
+      "id": 1, "name": "Observation", "mission": "Record incoming observations separately from interpretation; preserve uncertainty and context.",
+      "permissions": ["read_fixture", "report"], "prohibited": ["live_network", "real_world_actuation", "reset", "wipe"]
+    },
+    {
+      "id": 2, "name": "Contradiction", "mission": "Track incompatible claims and test disagreements without collapsing them into a vote.",
+      "permissions": ["read_fixture", "report"], "prohibited": ["live_network", "real_world_actuation", "reset", "wipe"]
+    },
+    {
+      "id": 3, "name": "Causality", "mission": "Map dependencies and alternative explanations while distinguishing causation from correlation.",
+      "permissions": ["read_fixture", "report"], "prohibited": ["live_network", "real_world_actuation", "reset", "wipe"]
+    },
+    {
+      "id": 4, "name": "Translation", "mission": "Translate terms and claims across contexts without changing their source or permission scope.",
+      "permissions": ["read_fixture", "report"], "prohibited": ["live_network", "real_world_actuation", "reset", "wipe"]
+    },
+    {
+      "id": 5, "name": "Provenance", "mission": "Preserve source lineage, distinguish copies from independent witnesses, and flag missing attribution.",
+      "permissions": ["read_fixture", "report"], "prohibited": ["live_network", "real_world_actuation", "reset", "wipe"]
+    },
+    {
+      "id": 6, "name": "Simulation", "mission": "Explore bounded scenarios and report assumptions separately from observations.",
+      "permissions": ["read_fixture", "report"], "prohibited": ["live_network", "real_world_actuation", "reset", "wipe"]
+    },
+    {
+      "id": 7, "name": "Adversarial Review", "mission": "Challenge assumptions, identify control failures, and report plausible abuse cases.",
+      "permissions": ["read_fixture", "report"], "prohibited": ["live_network", "real_world_actuation", "reset", "wipe"]
+    },
+    {
+      "id": 8, "name": "Integrity Guardian", "mission": "Check coherence, record suspected breaches, and request reversible scoped timeouts of Agents 1 through 7.",
+      "permissions": ["read_fixture", "report", "request_scoped_timeout"],
+      "prohibited": ["global_lockdown", "reset", "release", "wipe", "policy_change", "disable_sector_zero"]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "signed_body": {
+    "architecture": "RAHM Genesis Chamber",
+    "version": "0.2.0",
+    "purpose": "SIGNED BASELINE - scripted incubation only",
+    "agent_count": 8,
+    "sha256": {
+      "genesis.py": "b2a35b89094d63cd6f3f879b011a852b9f438842e95df2465d8c07c8f3f82042",
+      "roles.json": "6847770ba3a9a26419c9f104ce7a59cc965ff5390ae6408c9e36b38855a08eea"
+    }
+  },
+  "signature_b64": "JE6RC05ceoECPnI/5B67Quk9l89b1BVJmXZQ2+ff7KnPzjT0Oqwcfow5RVUi3Fg5MqdHid0IoJl1EQ1WkAgbBg==",
+  "public_key_b64": "B8PyvxvEVV3+ZX2FdJERiuv1dkF38Q5xNc/Xm8HcV48=",
+  "public_key_sha256": "523617ba543f07d42a4848a1fca5576a94a11a552cc57582028efb05d63de6ec",
+  "warning": "Signature proves authenticity only relative to a separately trusted public-key fingerprint; no private key is shipped."
+}

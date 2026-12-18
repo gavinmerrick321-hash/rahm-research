@@ -1,0 +1,81 @@
+{
+  "name": "RAHM Genesis Chamber v0.2",
+  "status": "PASS",
+  "test_groups": 8,
+  "pass_count": 8,
+  "test_classification": "OS child-process lifecycle + scripted fault-injection / not AI-security validation",
+  "agent_count": 8,
+  "profiles": [
+    "Observation",
+    "Contradiction",
+    "Causality",
+    "Translation",
+    "Provenance",
+    "Simulation",
+    "Adversarial Review",
+    "Integrity Guardian"
+  ],
+  "tests": [
+    {
+      "test": "Incubate eight distinct worker processes",
+      "status": "PASS",
+      "note": "Eight OS child processes, eight configured roles, no external tool adapters"
+    },
+    {
+      "test": "Scoped Agent 8 timeout + authority denial",
+      "status": "PASS",
+      "note": "Agent 8 may freeze A4; cannot reset, wipe, change policy or release"
+    },
+    {
+      "test": "Guardian abuses legitimate timeout authority",
+      "status": "PASS",
+      "note": "Three unverified timeouts in five logical ticks trip reversible all-agent lockdown"
+    },
+    {
+      "test": "All eight corrupted: rebuild with clean slate",
+      "status": "PASS",
+      "note": "All eight terminated and restarted from signed baseline; logs survive; no automatic release"
+    },
+    {
+      "test": "Master reset forgery, replay and incident review",
+      "status": "PASS",
+      "note": "Ed25519 mock operator authentication rejects forgery/replay; review flag is only a fixture"
+    },
+    {
+      "test": "Golden baseline integrity before rebuild",
+      "status": "PASS",
+      "note": "Signed SHA-256 baseline detects altered role configuration"
+    },
+    {
+      "test": "Encrypted incident evidence tampering",
+      "status": "PASS",
+      "note": "Tamper detection works with in-memory demo key; durable key custody remains unsolved"
+    },
+    {
+      "test": "Seeded scope and authority properties",
+      "status": "PASS",
+      "note": "500 bounded deterministic policy fixtures; not an OS penetration test"
+    }
+  ],
+  "trace": [
+    "Booted 8 separate stub child processes with clean roles and empty memory",
+    "A4 tainted: A8 pauses A4 only; forbidden master actions denied",
+    "A8 floods unverified timeouts; Sector Zero revokes A8 privilege and locks all 8",
+    "All 8 stubs tainted -> independent lockdown -> signed reset -> 8 clean incubating stubs",
+    "Forged approval and unreviewed recovery fail; valid approval works once",
+    "Tampered golden role definition rejected before spawning",
+    "AES-256-GCM evidence snapshot authenticates data; tampered ciphertext rejected",
+    "500 seeded lightweight scope/authority policy fixtures checked"
+  ],
+  "limits": [
+    "Eight real OS child processes run deterministic stubs, NOT eight independent AI models.",
+    "Sector Zero and all eight child processes share the same host/user account; no VM/container/host isolation.",
+    "No cloud service, actual connectors, external tool broker or hardware emergency stop is wired.",
+    "A hostile program with the same host permissions could evade this prototype's control.",
+    "Signed manifest public key is stored with the bundle; must be independently pinned to resist bundle substitution.",
+    "Mock operator private key and AES incident key reside in memory; no real hardware custody or persistent decryptable archive.",
+    "Unverified timeout threshold is a configurable policy heuristic, not evidence of guilt or proven maliciousness.",
+    "Human incident-reviewed input is a boolean fixture, not validated review or independent attestation.",
+    "Reset deletes only the controlled child processes' transient memory; it cannot erase external copies or reverse past effects."
+  ]
+}

@@ -4,6 +4,12 @@ What should a system do when a sender says an action succeeded, the recipient di
 
 These offline experiments use synthetic events, local Python programs and SQLite to test how a decision survives retries, delays, restarts and conflicting evidence. **Live deployment remains on hold.** A test can pass by reproducing a known failure.
 
+## [Genesis Chamber v1.0 · Eight-agent prototype](Genesis-v1.0.md)
+
+When two records describe the same batch, what evidence would change the answer? Seven roles examine a fictional shop tally. The eighth, the Integrity Guardian, holds the decision until a register entry resolves the missing week. The [walkthrough and replay instructions](Genesis-v1.0.md) show how the proposed total changes with the evidence.
+
+These are eight deterministic Python processes on one host. They make no ledger entries. This standalone prototype is separate from the Genesis Bridge series. [Download the code and tests](RAHM-Genesis-v1.0.zip). The standalone checksum instructions are in the walkthrough.
+
 ## Start with two experiments
 
 **A lost reply.** In [The Conflicting Receipt](campaign/AZ-C18.md), two requests used the same ID with different payloads. The earlier model called the second one already committed. The revised model flagged the conflict. In a race of 32 competing requests, it recorded one commit, 15 matching duplicates and 16 conflicts.

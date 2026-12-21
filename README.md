@@ -4,6 +4,14 @@ What should a system do when a sender says an action succeeded, the recipient di
 
 These offline experiments use synthetic events, local Python programs and SQLite to test how a decision survives retries, delays, restarts and conflicting evidence. **Live deployment remains on hold.** A test can pass by reproducing a known failure.
 
+## [Operation Beautiful Day · Genesis 3.7](Genesis-v3.7.md)
+
+![Timeline of two reported captures at 09:12 and 09:14 during a simulated six-minute outage.](Genesis-3.7-timeline.svg)
+
+**Three histories agree that a reader captured two events. Could the reader even turn on?** In this offline experiment, six simulated sensors give eight Python workers a way to check the claim. A voltage reading and an open isolator contradict both timestamps. Allow backup power and the answer changes to *unknown*.
+
+[Read the experiment](Genesis-v3.7.md) · [Download the Python source, tests and reports](RAHM-Genesis-3.7.zip)
+
 ## [Genesis Chamber v1.0 · Eight-agent prototype](Genesis-v1.0.md)
 
 When two records describe the same batch, what evidence would change the answer? Seven roles examine a fictional shop tally. The eighth, the Integrity Guardian, holds the decision until a register entry resolves the missing week. The [walkthrough and replay instructions](Genesis-v1.0.md) show how the proposed total changes with the evidence.

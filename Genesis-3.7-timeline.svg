@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="318" viewBox="0 0 1080 318" role="img" aria-labelledby="title desc">
+<title id="title">Operation Beautiful Day | Genesis 3.7</title>
+<desc id="desc">The simulated outage ran from 09:10 to 09:16. F687 was reported at 09:12 and F369 at 09:14.</desc>
+<rect width="1080" height="318" rx="18" fill="#132d41"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="53" y="43" font-size="17" letter-spacing="3" fill="#8de4db">RAHM  /  GENESIS 3.7</text>
+<text x="50" y="99" fill="#faf6e9" font-size="46" font-weight="bold">Operation Beautiful Day</text>
+<g transform="translate(907 109)"><path d="M-88 0 A88 88 0 0 1 88 0" stroke="#ffd18b" stroke-width="1" fill="none" opacity=".27"/><path d="M-70 0 A70 70 0 0 1 70 0" stroke="#ffd18b" fill="none" opacity=".52"/><path d="M-54 0 A54 54 0 0 1 54 0" fill="#ffba68"/><path d="M-113 0H113M-45 9H45M-35 18H35M-20 27H20" stroke="#ffc783" stroke-width="3"/></g>
+<rect x="60" y="193" width="960" height="47" rx="5" fill="#091a2c"/>
+<rect x="180" y="193" width="720" height="47" rx="5" fill="#ffd394"/>
+<g text-anchor="middle" font-size="20" fill="#faf6e9">
+<text x="420" y="159">F687</text><text x="660" y="159">F369</text>
+<path d="M420 168V200M660 168V200" stroke="#fff8da" stroke-width="3"/>
+<g fill="#172b3e"><circle cx="420" cy="203" r="6"/><circle cx="660" cy="203" r="6"/></g>
+<text x="540" y="224" fill="#172b3e" font-size="18" font-weight="bold" letter-spacing="1">SIMULATED OUTAGE</text>
+<g fill="#e3edf5" font-family="DejaVu Sans Mono,monospace" font-size="21">
+<text x="180" y="279">09:10</text><text x="420" y="279">09:12</text><text x="660" y="279">09:14</text><text x="900" y="279">09:16</text>
+</g></g></g></svg>

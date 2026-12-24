@@ -2,7 +2,7 @@
 
 ZIP SHA-256 `c22252ea0ab937cb8a62e5b5aa4afb61ce68d34a3803e2bf83f4f3029d4b689f`
 
-After extraction, run `sha256sum -c SHA256SUMS.txt` inside `Genesis-v1/`. This standalone package is outside the AZ and GB archive verifier.
+After extraction, run `sha256sum -c SHA256SUMS.txt` inside `Genesis-v1/`. On `main`, [`python3 verify.py`](README.md#verification-and-scope) checks this ZIP and its inventory directly from the repository root.
 
 # RAHM Genesis Chamber v1.0 | The extra 440 pounds
 

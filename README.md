@@ -65,6 +65,30 @@ The weekly reports follow the evolution log from V12.4 through V13.0. The last e
 
 ## Verification and scope
 
-Download a ZIP and extract it into a disposable directory. From the directory containing its checksum list, run `sha256sum -c SHA256SUMS.txt` before using any verifier. For a full checkout, run `python3 verify.py` at the repository root. The script checks files and archived bytes without executing experiment code.
+From a trusted checkout, run one command at the repository root with Python 3.9+ (standard library only).
 
-[Archive digests](archives.csv) distinguish original and public copies. [Release notes](METHODS.md) describe omitted material, checks performed, and known limits. No license has been added.
+```bash
+python3 verify.py
+```
+
+The verifier chooses the layout from the study folders. To require a specific layout, use `python3 verify.py --profile main`, substituting `campaign` or `weekly` for a dedicated branch. This also works without Git metadata.
+
+| Layout | Archives checked | Payload files |
+|---|---:|---:|
+| `main` · both lines, shared material and both standalone Genesis releases | 13 | 552 |
+| `campaign` · campaign and shared material | 4 | 142 |
+| `weekly` · weekly and shared material | 9 | 164 |
+
+The verifier checks the pinned [archive catalogue](archives.csv) and folder checksum lists, the listed field reports, each public ZIP's SHA-256 and its complete internal inventory. Counts exclude the checksum list itself. Historical original hashes remain for comparison with private copies.
+
+On `main`, the two published Genesis hashes are pinned separately in `verify.py`. Both releases are required. Their inventories cover 13 and 253 files respectively. The listed files and checksum list in `Genesis-v1/` must also match the v1.0 ZIP.
+
+Success prints the totals and returns zero. A mismatch returns a nonzero status. Check the reported path against a trusted copy before updating any pins.
+
+For the verifier's regression and tamper tests, run `python3 -B -m unittest -v test_verify`. Tests use temporary copies and in-memory ZIPs.
+
+Verification runs offline without extracting files or running experiment code. It checks integrity relative to the trusted verifier. It cannot establish authorship, independently validate results or authorize operational use. **Live deployment remains on HOLD.**
+
+For an individual download, first compare its SHA-256 with the public digest in the catalogue or Genesis walkthrough. After extraction in a disposable directory, run `sha256sum -c SHA256SUMS.txt` from the directory containing the list.
+
+[Release notes](METHODS.md) describe omitted material, checks performed, and known limits. No license has been added.

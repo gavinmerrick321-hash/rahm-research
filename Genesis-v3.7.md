@@ -45,7 +45,7 @@ Start with `property/results.txt`. Compare `property/outage.json` with `property
 
 ## Verification
 
-The ZIP includes the full Python source, archived inputs, replay reports and earlier experiments. The public copy adds the project title and dependency file, removes a personal attribution and refreshes the inventory. This standalone release is separate from the AZ and Genesis Bridge archive verifier.
+The ZIP includes the full Python source, archived inputs, replay reports and earlier experiments. The public copy adds the project title and dependency file, removes a personal attribution and refreshes the inventory. On `main`, [`python3 verify.py`](README.md#verification-and-scope) checks this ZIP and its inventory directly from the repository root.
 
 ZIP SHA-256
 

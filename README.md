@@ -1,8 +1,12 @@
 # RAHM Research
 
+[![Archive integrity on main](https://github.com/gavinmerrick321-hash/rahm-research/actions/workflows/verify.yml/badge.svg?branch=main&event=push)](https://github.com/gavinmerrick321-hash/rahm-research/actions/workflows/verify.yml)
+
 What should a system do when a sender says an action succeeded, the recipient disagrees, and the record looks convincing?
 
 These offline experiments use synthetic events, local Python programs and SQLite to test how a decision survives retries, delays, restarts and conflicting evidence. **Live deployment remains on hold.** A test can pass by reproducing a known failure.
+
+[Eight-agent architecture](ARCHITECTURE.md) · [Failure registry](FAILURES.md) · [Research roadmap](ROADMAP.md) · [Verify the archives](#verification-and-scope)
 
 ## [Operation Beautiful Day · Genesis 3.7](Genesis-v3.7.md)
 
@@ -64,6 +68,8 @@ The weekly reports follow the evolution log from V12.4 through V13.0. The last e
 [GB22–GB30 · October 15](shared/GB22-30.md) ([evidence](shared/GB22-30.zip)) is a separate nine-stage series. GB30 tests whether a prior approval survives an emergency stop. It does not represent an AZ30 run.
 
 ## Verification and scope
+
+The [GitHub Actions workflow](.github/workflows/verify.yml) runs on pushes and pull requests to `main`. It requires the full set of 13 archives and runs the verifier’s regression and tamper tests. The badge shows the latest push result on `main`. Click it for the logs.
 
 From a trusted checkout, run one command at the repository root with Python 3.9+ (standard library only).
 

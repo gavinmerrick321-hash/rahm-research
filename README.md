@@ -8,6 +8,10 @@ These offline experiments use synthetic events, local Python programs and SQLite
 
 [Eight-agent architecture](ARCHITECTURE.md) · [Failure registry](FAILURES.md) · [Research roadmap](ROADMAP.md) · [Verify the archives](#verification-and-scope)
 
+## [Genesis 5.8 · Three departments, one wrong order](Genesis-v5.8.md)
+
+Cutting, dispatch and billing agreed. Where did the order change? [Follow the three records by hand](Genesis-v5.8.md#a-trace-you-can-check-by-hand) and see when a shared paper trail can mislead the reviewers. This is a research note with a synthetic example. The verified archive catalogue is unchanged.
+
 ## [Operation Beautiful Day · Genesis 3.7](Genesis-v3.7.md)
 
 ![Timeline of two reported captures at 09:12 and 09:14 during a simulated six-minute outage.](Genesis-3.7-timeline.svg)

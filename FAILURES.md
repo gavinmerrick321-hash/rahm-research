@@ -22,6 +22,8 @@ These deliberately chosen cases show which details the warning depends on. They 
 
 [Genesis 3.7 archive](RAHM-Genesis-3.7.zip) · See `Genesis-3.7/HISTORY-3.6.8.md` and the individual trials in `Genesis-3.7/v3/stress.json`.
 
+**Related study.** [Genesis 5.8](Genesis-v5.8.md) follows a wrong order through three departments. It preserves a case where consistent but incorrect paperwork falsely links independent reports.
+
 ## F03 A conflicting retry
 
 **The AZ17 baseline hid a changed request.** After recording `ALLOW A`, it replied `already_committed` to `DENY B` under the same ID. The database still held only the first row. The reply concealed the disagreement.
